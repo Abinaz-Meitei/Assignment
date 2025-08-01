@@ -1,0 +1,161 @@
+/* Base Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.example {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f0f8ff;
+}
+
+h2 {
+    color: #3498db;
+    margin-top: 0;
+}
+
+/* 1. :hover example */
+.hover-button {
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.hover-button:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* 2. :focus example */
+.focus-input {
+    padding: 10px;
+    width: 100%;
+    max-width: 300px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.focus-input:focus {
+    outline: none;
+    border-color: #9b59b6;
+    box-shadow: 0 0 5px rgba(155, 89, 182, 0.5);
+}
+
+/* 3. :first-child and :nth-child() example */
+.child-list {
+    list-style: none;
+    padding: 0;
+}
+
+.child-list li {
+    padding: 10px;
+    margin: 5px 0;
+    background-color: #e8f8f5;
+    border-left: 4px solid #1abc9c;
+}
+
+.child-list li:first-child {
+    background-color: #d4e6f1;
+    border-left-color: #3498db;
+    font-weight: bold;
+}
+
+.child-list li:nth-child(4) {
+    background-color: #fdedec;
+    border-left-color: #e74c3c;
+    font-style: italic;
+}
+
+/* 4. :active example */
+.active-button {
+    padding: 10px 20px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.1s ease;
+}
+
+.active-button:active {
+    background-color: #27ae60;
+    transform: translateY(2px);
+    box-shadow: none;
+}
+
+/* 5. :visited example */
+.visited-link {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.visited-link:visited {
+    color: #9b59b6;
+}
+
+/* Bonus: :checked example */
+.styled-checkbox {
+    display: none;
+}
+
+.styled-checkbox + label {
+    display: inline-block;
+    padding: 10px 15px 10px 35px;
+    margin: 5px;
+    position: relative;
+    cursor: pointer;
+}
+
+.styled-checkbox + label::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #3498db;
+    border-radius: 3px;
+    background-color: white;
+}
+
+.styled-checkbox:checked + label::before {
+    background-color: #3498db;
+}
+
+.styled-checkbox:checked + label::after {
+    content: "✓";
+    position: absolute;
+    left: 14px;
+    top: 10px;
+    color: white;
+    font-size: 14px;
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Display Properties Demonstration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+        }
+        
+        h1 {
+            color: #333;
+        }
+        
+        .container {
+            margin-bottom: 30px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        
+        .example {
+            margin-bottom: 15px;
+        }
+        
+        /* Display property examples */
+        .block-example {
+            display: block;
+            background-color: #ffcccc;
+            width: 200px;
+            height: 50px;
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid #ff9999;
+        }
+        
+        .inline-example {
+            display: inline;
+            background-color: #ccffcc;
+            width: 200px; /* This will be ignored */
+            height: 50px; /* This will be ignored */
+            margin: 10px 5px;
+            padding: 10px 5px;
+            border: 1px solid #99cc99;
+        }
+        
+        .inline-block-example {
+            display: inline-block;
+            background-color: #ccccff;
+            width: 150px;
+            height: 40px;
+            margin: 10px 5px;
+            padding: 10px 5px;
+            border: 1px solid #9999cc;
+        }
+        
+        .none-example {
+            display: none;
+            background-color: #ffffcc;
+            width: 200px;
+            height: 50px;
+            padding: 10px;
+            border: 1px solid #cccc99;
+        }
+        
+        .original-div {
+            background-color: #f0f0f0;
+            margin: 5px 0;
+            padding: 5px;
+            border: 1px dashed #999;
+        }
+        
+        .original-span {
+            background-color: #f0f0f0;
+            margin: 5px 0;
+            padding: 5px;
+            border: 1px dashed #999;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Display Properties Demonstration</h1>
+    
+    <div class="container">
+        <h2>Original Elements (No display property applied)</h2>
+        
+        <div class="example">
+            <h3>Div elements (default display: block)</h3>
+            <div class="original-div">First div</div>
+            <div class="original-div">Second div</div>
+            <div class="original-div">Third div</div>
+        </div>
+        
+        <div class="example">
+            <h3>Span elements (default display: inline)</h3>
+            <span class="original-span">First span</span>
+            <span class="original-span">Second span</span>
+            <span class="original-span">Third span</span>
+        </div>
+    </div>
+    
+    <div class="container">
+        <h2>Display: block</h2>
+        <p>Block elements break to the next line, respect width and height, and take up the full width available.</p>
+        
+        <div class="example">
+            <span class="block-example">Span with display: block</span>
+            <span class="block-example">Another span as block</span>
+            <div class="block-example">Div with display: block</div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <h2>Display: inline</h2>
+        <p>Inline elements stay on the same line, ignore width and height, and only take up as much space as their content.</p>
+        
+        <div class="example">
+            <div class="inline-example">Div with display: inline</div>
+            <div class="inline-example">Another div as inline</div>
+            <span class="inline-example">Span with display: inline</span>
+        </div>
+    </div>
+    
+    <div class="container">
+        <h2>Display: inline-block</h2>
+        <p>Inline-block elements stay on the same line but respect width and height.</p>
+        
+        <div class="example">
+            <div class="inline-block-example">Div with display: inline-block</div>
+            <div class="inline-block-example">Another div as inline-block</div>
+            <span class="inline-block-example">Span with display: inline-block</span>
+        </div>
+    </div>
+    
+    <div class="container">
+        <h2>Display: none</h2>
+        <p>Elements with display: none completely disappear from the page (not just invisible - they don't take up any space).</p>
+        
+        <div class="example">
+            <div class="none-example">Div with display: none (you won't see this)</div>
+            <span class="none-example">Span with display: none (you won't see this)</span>
+            <div>This element comes after the hidden elements but shows up right after the previous content.</div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <h2>Observations Summary</h2>
+        <ul>
+            <li><strong>Elements that break to the next line:</strong> Block elements (default for divs) and elements with display: block</li>
+            <li><strong>Elements that ignore width and height:</strong> Inline elements (default for spans) and elements with display: inline</li>
+            <li><strong>Elements that disappear:</strong> Elements with display: none</li>
+            <li><strong>Inline-block elements:</strong> Stay in line like inline elements but respect width/height like block elements</li>
+            <li>You can change the default display behavior of any element with CSS</li>
+        </ul>
+    </div>
+</body>
+</html>

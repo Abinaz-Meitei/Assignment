@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Margins Demonstration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .box {
+            padding: 20px;
+            border: 2px solid #333;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+        
+        /* Box with top and bottom margins only */
+        .top-bottom-margin {
+            background-color: #ffcccc;
+            margin: 30px 0; /* top and bottom only */
+            /* Equivalent to:
+               margin-top: 30px;
+               margin-bottom: 30px;
+               margin-left: 0;
+               margin-right: 0; */
+        }
+        
+        /* Box with 4-value shorthand margin */
+        .four-value-margin {
+            background-color: #ccffcc;
+            margin: 10px 30px 50px 70px; /* top, right, bottom, left */
+            /* Clockwise order: top, right, bottom, left */
+        }
+        
+        /* Centered box using margin: auto */
+        .centered-box {
+            background-color: #ccccff;
+            width: 60%;
+            margin: 20px auto; /* top and bottom 20px, left and right auto */
+            /* The auto margins center the box horizontally */
+        }
+        
+        .description {
+            background-color: #ffffcc;
+            padding: 15px;
+            border-left: 4px solid #ffcc00;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Margins Demonstration</h1>
+        
+        <div class="description">
+            <p>This page demonstrates different margin techniques in CSS:</p>
+            <ul>
+                <li>A box with top and bottom margins only</li>
+                <li>A box using the 4-value shorthand (top, right, bottom, left)</li>
+                <li>A box that is centered horizontally using margin: auto</li>
+            </ul>
+            <p>Boxes are stacked vertically with spacing controlled by margins.</p>
+        </div>
+        
+        <!-- Box with top and bottom margins only -->
+        <div class="box top-bottom-margin">
+            <h2>Top and Bottom Margins Only</h2>
+            <p>This box has margins only on the top (30px) and bottom (30px).</p>
+            <p>Left and right margins are set to 0 (default).</p>
+            <p>CSS used: <code>margin: 30px 0;</code></p>
+        </div>
+        
+        <!-- Box with 4-value shorthand margin -->
+        <div class="box four-value-margin">
+            <h2>4-Value Shorthand Margin</h2>
+            <p>This box uses the 4-value margin shorthand:</p>
+            <ul>
+                <li>Top margin: 10px</li>
+                <li>Right margin: 30px</li>
+                <li>Bottom margin: 50px</li>
+                <li>Left margin: 70px</li>
+            </ul>
+            <p>CSS used: <code>margin: 10px 30px 50px 70px;</code></p>
+            <p>Remember the order: top, right, bottom, left (clockwise).</p>
+        </div>
+        
+        <!-- Centered box using margin: auto -->
+        <div class="box centered-box">
+            <h2>Horizontally Centered Box</h2>
+            <p>This box is centered horizontally using <code>margin: auto</code>.</p>
+            <p>The box has a fixed width (60% of parent) and auto margins on left and right.</p>
+            <p>CSS used: <code>width: 60%; margin: 20px auto;</code></p>
+        </div>
+        
+        <div class="description">
+            <h3>Key Observations:</h3>
+            <ul>
+                <li>Margins create space <strong>outside</strong> an element's border</li>
+                <li>Shorthand margin properties follow a clockwise order (top, right, bottom, left)</li>
+                <li><code>margin: auto</code> is powerful for horizontal centering when combined with a width</li>
+                <li>Vertical margins between elements will collapse (use only one margin value between elements)</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,174 @@
+/* Base Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.example {
+    margin-bottom: 40px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f5f9ff;
+}
+
+h2 {
+    color: #3498db;
+    margin-top: 0;
+}
+
+/* 1. ::first-letter example */
+.first-letter-example::first-letter {
+    font-size: 3em;
+    float: left;
+    line-height: 0.8;
+    margin-right: 8px;
+    color: #e74c3c;
+    font-weight: bold;
+    font-family: Georgia, serif;
+}
+
+/* 2. ::first-line example */
+.first-line-example::first-line {
+    font-weight: bold;
+    color: #2980b9;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 1.1em;
+}
+
+/* 3. ::before and ::after examples */
+.fancy-button {
+    position: relative;
+    padding: 12px 24px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 15px;
+    overflow: hidden;
+}
+
+.fancy-button::before {
+    content: "★";
+    position: absolute;
+    left: -20px;
+    transition: all 0.3s ease;
+}
+
+.fancy-button:hover::before {
+    left: 10px;
+}
+
+.fancy-button::after {
+    content: "★";
+    position: absolute;
+    right: -20px;
+    transition: all 0.3s ease;
+}
+
+.fancy-button:hover::after {
+    right: 10px;
+}
+
+.icon-button {
+    padding: 12px 24px 12px 40px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    position: relative;
+}
+
+.icon-button::before {
+    content: "↓";
+    position: absolute;
+    left: 15px;
+    font-size: 18px;
+}
+
+.decorated-heading {
+    position: relative;
+    padding-left: 30px;
+    color: #9b59b6;
+}
+
+.decorated-heading::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    background-color: #9b59b6;
+    border-radius: 50%;
+}
+
+.decorated-heading::after {
+    content: "!";
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-weight: bold;
+}
+
+/* 4. ::selection example */
+.selectable-text::selection {
+    background-color: #f39c12;
+    color: white;
+    text-shadow: none;
+}
+
+/* Bonus: Combined example */
+.combined-text::first-letter {
+    font-size: 2.5em;
+    float: left;
+    line-height: 0.9;
+    margin-right: 8px;
+    color: #e74c3c;
+    font-family: Georgia, serif;
+}
+
+.combined-text::first-line {
+    font-weight: bold;
+    color: #16a085;
+}
+
+.combined-text::selection {
+    background-color: #8e44ad;
+    color: white;
+}
+
+.button-container {
+    margin-bottom: 20px;
+}
+
+.combined-example span {
+    font-size: 0.7em;
+    color: #7f8c8d;
+    margin-left: 10px;
+}

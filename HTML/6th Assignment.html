@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Tag Demonstration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        .image-container {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .image-box {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            text-align: center;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+        .caption {
+            margin-top: 10px;
+            font-style: italic;
+            color: #555;
+        }
+        .missing-image {
+            background-color: #ffecec;
+            padding: 20px;
+            border: 1px dashed #ff6b6b;
+        }
+    </style>
+</head>
+<body>
+    <h1>Image Tag Demonstration</h1>
+    
+    <div class="image-container">
+        <!-- Local image with width and height set -->
+        <div class="image-box">
+            <h2>1. Local Image with Fixed Dimensions</h2>
+            <img src="https://media.istockphoto.com/id/184847285/photo/classic-american-muscle-car.jpg?s=2048x2048&w=is&k=20&c=ivzP8cVofRgO9HQLa71F2A4xv8QaxwDepta-SMYqNz0=" alt="Red Car" width="400" height="300">
+            <div class="caption">This local image has specific width and height attributes set (400x300).</div>
+        </div>
+        
+        <!-- Image from web URL -->
+        <div class="image-box">
+            <h2>2. Image from Web URL</h2>
+            <img src="https://images.unsplash.com/photo-1529736576495-1ed4a29ca7e1" alt="Beautiful landscape from Unsplash">
+            <div class="caption">This image is loaded directly from a web URL (Unsplash).</div>
+        </div>
+        
+        <!-- Image with missing path -->
+        <div class="image-box missing-image">
+            <h2>3. Missing Image with Alt Text</h2>
+            <img src="images/non-existent-image.jpg" alt="This image cannot be loaded - it shows alternative text">
+            <div class="caption">When an image can't be loaded, the alt text is displayed instead.</div>
+        </div>
+        
+        <!-- Resized image using HTML attributes -->
+        <div class="image-box">
+            <h2>4. Resized Image Using HTML Attributes</h2>
+            <img src="https://media.istockphoto.com/id/184847285/photo/classic-american-muscle-car.jpg?s=2048x2048&w=is&k=20&c=ivzP8cVofRgO9HQLa71F2A4xv8QaxwDepta-SMYqNz0=" alt="Red Car" width="200">
+            <div class="caption">This image is resized to 200px width using HTML width attribute (height scales proportionally).</div>
+        </div>
+    </div>
+</body>
+</html>

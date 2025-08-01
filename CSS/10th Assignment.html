@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo-classes Demo</title>
+    <link rel="stylesheet" href="10th.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Pseudo-classes Demonstration</h1>
+        
+        <!-- 1. :hover example -->
+        <section class="example">
+            <h2>:hover</h2>
+            <button class="hover-button">Hover Over Me</button>
+            <p>Changes style when mouse hovers over the element</p>
+        </section>
+
+        <!-- 2. :focus example -->
+        <section class="example">
+            <h2>:focus</h2>
+            <input type="text" class="focus-input" placeholder="Click here to focus">
+            <p>Changes style when element receives focus</p>
+        </section>
+
+        <!-- 3. :first-child and :nth-child() example -->
+        <section class="example">
+            <h2>:first-child and :nth-child()</h2>
+            <ul class="child-list">
+                <li>First item (special style)</li>
+                <li>Second item</li>
+                <li>Third item</li>
+                <li>Fourth item (special style)</li>
+                <li>Fifth item</li>
+            </ul>
+        </section>
+
+        <!-- 4. :active example -->
+        <section class="example">
+            <h2>:active</h2>
+            <button class="active-button">Press and Hold Me</button>
+            <p>Changes style while element is being activated/clicked</p>
+        </section>
+
+        <!-- 5. :visited example -->
+        <section class="example">
+            <h2>:visited</h2>
+            <div class="link-container">
+                <a href="#visited-link" class="visited-link">Click me (will change when visited)</a>
+                <p>Changes style for visited links (click the link above)</p>
+            </div>
+        </section>
+
+        <!-- Bonus: :checked example -->
+        <section class="example">
+            <h2>:checked (Bonus)</h2>
+            <div class="checkbox-container">
+                <input type="checkbox" id="check1" class="styled-checkbox">
+                <label for="check1">Check me</label>
+                <input type="checkbox" id="check2" class="styled-checkbox">
+                <label for="check2">Check me too</label>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

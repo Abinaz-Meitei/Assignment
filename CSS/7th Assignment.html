@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning Demo</title>
+    <link rel="stylesheet" href="7th.css">
+</head>
+<body>
+    <!-- Sticky Header -->
+    <header class="sticky-header">
+        <h1>CSS Positioning Demo</h1>
+        <p>Scroll down to see different positioning examples</p>
+    </header>
+
+    <!-- Fixed Element -->
+    <div class="fixed-box">
+        Fixed Position
+    </div>
+
+    <!-- Static Position -->
+    <section class="demo-section">
+        <h2>1. Static Position (default)</h2>
+        <div class="box static-box">
+            This div has position: static<br>
+            It remains in normal document flow
+        </div>
+        <div class="box reference-box">
+            Reference box showing original position
+        </div>
+    </section>
+
+    <!-- Relative Position -->
+    <section class="demo-section">
+        <h2>2. Relative Position</h2>
+        <div class="box relative-box">
+            This div has position: relative<br>
+            Offset 30px left and 20px down from normal position
+        </div>
+        <div class="box reference-box">
+            Reference box showing original position
+        </div>
+    </section>
+
+    <!-- Absolute Position -->
+    <section class="demo-section relative-container">
+        <h2>3. Absolute Position</h2>
+        <p>This container has position: relative</p>
+        <div class="box absolute-box">
+            This div has position: absolute<br>
+            Positioned 40px from bottom and 50px from right of container
+        </div>
+    </section>
+
+    <!-- Content to demonstrate scrolling -->
+    <section class="scroll-content">
+        <h2>Scroll to see Fixed and Sticky behavior</h2>
+        <div class="sticky-note">
+            This note becomes sticky when scrolling to this point
+        </div>
+        <div class="content-block">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        </div>
+    </section>
+</body>
+</html>

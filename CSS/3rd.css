@@ -1,0 +1,106 @@
+/* Base styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Heading sizes */
+.main-heading {
+    font-size: 2.5rem;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    color: #2c3e50;
+}
+
+.sub-heading {
+    font-size: 1.5rem;
+    font-family: 'Open Sans', sans-serif;
+    text-align: center;
+    color: #7f8c8d;
+    margin-bottom: 40px;
+}
+
+h3 {
+    font-size: 1.3rem;
+    color: #3498db;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+}
+
+/* Font size examples */
+.large-text {
+    font-size: 1.5rem;
+}
+
+.medium-text {
+    font-size: 1.1rem;
+}
+
+.small-text {
+    font-size: 0.9rem;
+}
+
+/* Font style examples */
+.bold-text {
+    font-weight: 700;
+}
+
+.italic-text {
+    font-style: italic;
+}
+
+.uppercase-text {
+    text-transform: uppercase;
+}
+
+/* Spacing examples */
+.wide-spacing {
+    letter-spacing: 0.2rem;
+}
+
+.tight-spacing {
+    letter-spacing: -0.05rem;
+}
+
+.loose-line-height {
+    line-height: 2.0;
+}
+
+.tight-line-height {
+    line-height: 1.2;
+}
+
+/* Font family comparison */
+.roboto {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1rem;
+}
+
+.open-sans {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.1rem;
+}
+
+.poppins {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1rem;
+}
+
+/* Section styling */
+section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+section p {
+    margin: 15px 0;
+    padding: 10px;
+    background-color: white;
+    border-radius: 4px;
+}

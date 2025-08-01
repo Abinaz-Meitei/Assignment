@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lists Demonstration</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+        ol, ul {
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        dt {
+            font-weight: bold;
+            color: #e74c3c;
+            margin-top: 10px;
+        }
+        dd {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        .nested {
+            list-style-type: circle;
+            margin-top: 5px;
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML Lists Demonstration</h1>
+    
+    <!-- Ordered List for Daily Activities -->
+    <section>
+        <h2>My Daily Routine</h2>
+        <ol>
+            <li>Wake up at 7:00 AM</li>
+            <li>Morning exercise and meditation</li>
+            <li>Breakfast at 8:00 AM</li>
+            <li>Work/Study from 9:00 AM to 12:00 PM</li>
+            <li>Lunch break</li>
+            <li>Continue work from 1:00 PM to 5:00 PM</li>
+            <li>Evening walk or hobby time</li>
+            <li>Dinner at 7:30 PM</li>
+            <li>Relax and read before bed</li>
+            <li>Sleep by 11:00 PM</li>
+        </ol>
+    </section>
+    
+    <!-- Unordered List of Favorite Movies -->
+    <section>
+        <h2>My Top 5 Favorite Movies</h2>
+        <ul>
+            <li>The Shawshank Redemption</li>
+            <li>The Godfather</li>
+            <li>Inception</li>
+            <li>Pulp Fiction</li>
+            <li>The Dark Knight</li>
+        </ul>
+    </section>
+    
+    <!-- Description List of HTML Tags -->
+    <section>
+        <h2>HTML Tags Explained</h2>
+        <dl>
+            <dt>&lt;p&gt;</dt>
+            <dd>The paragraph tag defines a paragraph of text. It automatically adds some margin before and after the text to separate paragraphs.</dd>
+            
+            <dt>&lt;a&gt;</dt>
+            <dd>The anchor tag creates hyperlinks. It requires an href attribute to specify the link destination. Example: &lt;a href="https://example.com"&gt;Visit Example&lt;/a&gt;</dd>
+            
+            <dt>&lt;img&gt;</dt>
+            <dd>The image tag embeds images in web pages. It requires a src attribute to specify the image source and an alt attribute for accessibility. Example: &lt;img src="photo.jpg" alt="A beautiful landscape"&gt;</dd>
+        </dl>
+    </section>
+    
+    <!-- Nested List Example -->
+    <section>
+        <h2>My Hobbies with Subcategories</h2>
+        <ul>
+            <li>Sports
+                <ul class="nested">
+                    <li>Basketball</li>
+                    <li>Tennis</li>
+                </ul>
+            </li>
+            <li>Reading
+                <ul class="nested">
+                    <li>Science Fiction</li>
+                    <li>Biographies</li>
+                </ul>
+            </li>
+            <li>Cooking
+                <ul class="nested">
+                    <li>Italian Cuisine</li>
+                    <li>Baking</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+</body>
+</html>

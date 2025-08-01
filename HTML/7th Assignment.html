@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Audio Demonstration</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .audio-container {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .audio-demo {
+            margin: 15px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        h2 {
+            color: #3498db;
+            margin-top: 0;
+        }
+        .audio-info {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 10px;
+        }
+        .error-case {
+            background-color: #ffebee;
+            border-color: #ffcdd2;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML Audio Tag Demonstration</h1>
+    
+    <!-- Audio with controls -->
+    <div class="audio-container">
+        <div class="audio-demo">
+            <h2>1. Audio Player with Controls</h2>
+            <audio controls>
+                <source src="https://cdn.freesound.org/displays/782/782873_12880153_wave_bw_M.png" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <div class="audio-info">
+                This audio player shows default browser controls for play/pause, volume, and progress.
+            </div>
+        </div>
+    </div>
+    
+    <!-- Audio that autoplays and loops -->
+    <div class="audio-container">
+        <div class="audio-demo">
+            <h2>2. Auto-playing Looped Audio</h2>
+            <audio autoplay loop>
+                <source src="https://music.youtube.com/watch?v=jXwgShqzVas&si=TfFVBprk7fHG-ppw" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <div class="audio-info">
+                Note: Many browsers block autoplay unless the user has interacted with the page first.
+                This audio is set to loop continuously when played.
+            </div>
+        </div>
+    </div>
+    
+    <!-- Missing audio file with fallback -->
+    <div class="audio-container">
+        <div class="audio-demo error-case">
+            <h2>3. Missing Audio File (With Fallback)</h2>
+            <audio controls>
+                <source src="https://music.youtube.com/watch?v=jXwgShqzVas&si=TfFVBprk7fHG-ppw" type="audio/mpeg">
+                Error: The audio file could not be loaded. This is fallback content.
+            </audio>
+            <div class="audio-info">
+                When an audio file can't be found, the fallback text is displayed instead.
+                This is important for accessibility and user experience.
+            </div>
+        </div>
+    </div>
+</body>
+</html>

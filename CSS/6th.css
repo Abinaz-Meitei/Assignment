@@ -1,0 +1,109 @@
+/* Base Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.dimension-section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #3498db;
+    margin-top: 0;
+}
+
+/* Box Styles */
+.box {
+    margin: 15px 0;
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Fixed Pixel Dimensions */
+.pixel-box {
+    width: 300px;
+    height: 200px;
+    background-color: #e74c3c;
+    color: white;
+}
+
+/* Percentage Dimensions */
+.percent-box {
+    width: 80%;
+    height: 25%;
+    min-height: 100px;
+    background-color: #3498db;
+    color: white;
+}
+
+/* Viewport Units */
+.viewport-box {
+    width: 50vw;  /* 50% of viewport width */
+    height: 20vh; /* 20% of viewport height */
+    background-color: #2ecc71;
+    color: white;
+}
+
+/* Constrained Dimensions */
+.constrained-box {
+    width: 100%;
+    min-height: 150px;
+    max-width: 600px;
+    background-color: #f39c12;
+    color: white;
+}
+
+/* Mixed Units */
+.mixed-box {
+    width: 70%;
+    height: 150px;
+    background-color: #9b59b6;
+    color: white;
+}
+
+.resize-instructions {
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #ecf0f1;
+    border-radius: 5px;
+    font-style: italic;
+}
+
+/* Responsive Behavior */
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .dimension-section {
+        padding: 15px;
+    }
+    
+    .box {
+        padding: 15px;
+    }
+}

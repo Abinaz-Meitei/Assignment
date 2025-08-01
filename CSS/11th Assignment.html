@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo-elements Demo</title>
+    <link rel="stylesheet" href="11th.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Pseudo-elements Demonstration</h1>
+        
+        <!-- 1. ::first-letter example -->
+        <section class="example">
+            <h2>::first-letter</h2>
+            <p class="first-letter-example">This paragraph has a styled first letter. Notice how the first character is larger and different from the rest of the text. The rest of the paragraph continues normally with the regular styling.</p>
+        </section>
+
+        <!-- 2. ::first-line example -->
+        <section class="example">
+            <h2>::first-line</h2>
+            <p class="first-line-example">This paragraph has a styled first line. Only the first line of text will appear differently from the rest of the content. As you resize your browser window, you'll see how the styled portion changes dynamically based on what constitutes the "first line" at any given viewport width.</p>
+        </section>
+
+        <!-- 3. ::before and ::after examples -->
+        <section class="example">
+            <h2>::before and ::after</h2>
+            <div class="button-container">
+                <button class="fancy-button">Click Me</button>
+                <button class="icon-button">Download</button>
+            </div>
+            <h3 class="decorated-heading">Important Notice</h3>
+        </section>
+
+        <!-- 4. ::selection example -->
+        <section class="example">
+            <h2>::selection</h2>
+            <p class="selectable-text">Try selecting this text with your mouse. You'll see the highlight colors change from the default to our custom styling. This works for any text selection within this paragraph element.</p>
+        </section>
+
+        <!-- Bonus: Combined example -->
+        <section class="example">
+            <h2 class="combined-example">Combined Effects <span>(Bonus)</span></h2>
+            <p class="combined-text">This paragraph combines multiple pseudo-elements. The first letter is styled, the first line is different, and if you select text, it will show our custom selection styling. Pretty cool, right?</p>
+        </section>
+    </div>
+</body>
+</html>

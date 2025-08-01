@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Video Demonstration</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .video-container {
+            background-color: white;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .video-demo {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            text-align: center;
+        }
+        h2 {
+            color: #3498db;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        .video-info {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #f5f5f5;
+            border-radius: 4px;
+        }
+        video {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            background-color: #000;
+        }
+        .dimensions {
+            font-weight: bold;
+            color: #e91e63;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML Video Tag Demonstration</h1>
+    
+    <!-- Video with controls -->
+    <div class="video-container">
+        <div class="video-demo">
+            <h2>1. Video Player with Controls</h2>
+            <video controls width="600">
+                <source src="CSS-02.mp4" type="video/mp4">
+                Your browser does not support the HTML5 video tag.
+            </video>
+            <div class="video-info">
+                Standard video player with controls. Current width: <span class="dimensions">600px</span>.
+                Try changing the width attribute in the code to see how it affects the player.
+            </div>
+        </div>
+    </div>
+    
+    <!-- Auto-playing muted looped video -->
+    <div class="video-container">
+        <div class="video-demo">
+            <h2>2. Auto-playing Muted Looped Video</h2>
+            <video autoplay muted loop width="500">
+                <source src="CSS-02.mp4" type="video/mp4">
+                Your browser does not support the HTML5 video tag.
+            </video>
+            <div class="video-info">
+                This video is set to autoplay (muted), and loop continuously. Current width: <span class="dimensions">500px</span>.
+                Note: Browsers often require videos to be muted to allow autoplay.
+            </div>
+        </div>
+    </div>
+    
+    <!-- Video with poster image -->
+    <div class="video-container">
+        <div class="video-demo">
+            <h2>3. Video with Poster Image</h2>
+            <video controls poster="images/video-preview.jpg" width="400">
+                <source src="videos/city-time-lapse.mp4" type="video/mp4">
+                Your browser does not support the HTML5 video tag.
+            </video>
+            <div class="video-info">
+                This video shows a preview image before playback begins. Current width: <span class="dimensions">400px</span>.
+                The poster attribute specifies an image to display before the video plays.
+            </div>
+        </div>
+    </div>
+</body>
+</html>

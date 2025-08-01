@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buttons Assignment</title>
+    <style>
+        /* Internal CSS for button styling */
+        button, input[type="submit"], input[type="reset"] {
+            padding: 10px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: Arial, sans-serif;
+            transition: all 0.3s ease;
+        }
+        
+        /* Default button style */
+        button {
+            background-color: #4CAF50;
+            color: white;
+        }
+        
+        /* Hover effect for buttons */
+        button:hover:not(:disabled), 
+        input[type="submit"]:hover, 
+        input[type="reset"]:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Active effect for buttons */
+        button:active:not(:disabled), 
+        input[type="submit"]:active, 
+        input[type="reset"]:active {
+            transform: translateY(0);
+        }
+        
+        /* Disabled button style */
+        button:disabled {
+            background-color: #cccccc;
+            cursor: not-allowed;
+            opacity: 0.7;
+        }
+        
+        /* Custom class for danger button */
+        .danger {
+            background-color: #f44336;
+        }
+        
+        /* Custom class for success button */
+        .success {
+            background-color: #4CAF50;
+        }
+        
+        /* Info button style */
+        .info {
+            background-color: #2196F3;
+        }
+        
+        /* Form styling */
+        form {
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            max-width: 400px;
+        }
+        
+        /* Input field styling */
+        input[type="text"] {
+            padding: 8px;
+            margin: 5px 0;
+            width: 100%;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <h1>Button Examples</h1>
+    
+    <!-- Regular buttons -->
+    <div>
+        <button>Default Button</button>
+        <button class="info">Info Button</button>
+        <button disabled>Disabled Button</button>
+    </div>
+    
+    <!-- Danger button with custom class -->
+    <div style="margin-top: 20px;">
+        <button class="danger">Danger Button</button>
+    </div>
+    
+    <!-- Form with submit and reset buttons -->
+    <form>
+        <h2>Sample Form</h2>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+        
+        <div style="margin-top: 15px;">
+            <input type="submit" value="Submit Form">
+            <input type="reset" value="Reset Form">
+            <button class="success">Save</button>
+        </div>
+    </form>
+</body>
+</html>

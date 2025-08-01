@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Div and Span Example</title>
+    <style>
+        /* Internal CSS for styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f7fa;
+            color: #333;
+        }
+        
+        /* Styling for content sections */
+        .content-section {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .content-section h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+            margin-top: 0;
+        }
+        
+        /* Styling for notes */
+        .note {
+            background-color: #e8f4fc;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 4px 4px 0;
+        }
+        
+        .note h3 {
+            color: #2980b9;
+            margin-top: 0;
+        }
+        
+        /* Span styling examples */
+        .highlight {
+            background-color: #fffacd;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+        
+        .important {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .keyword {
+            font-style: italic;
+            color: #16a085;
+        }
+    </style>
+</head>
+<body>
+    <!-- First div section -->
+    <div class="content-section">
+        <h2>Web Development Basics</h2>
+        <p>When building websites, <span class="highlight">HTML provides the structure</span>, while <span class="highlight">CSS handles the presentation</span>. Together they form the foundation of all web pages.</p>
+        
+        <p>JavaScript adds <span class="important">interactivity</span> to websites, making them dynamic and responsive to user actions. Modern web development often includes frameworks like <span class="keyword">React</span> or <span class="keyword">Vue.js</span>.</p>
+    </div>
+    
+    <!-- Second div section -->
+    <div class="note">
+        <h3>Important Note</h3>
+        <p>Remember that <span class="important">semantic HTML</span> is crucial for accessibility and SEO. Elements like <span class="keyword">&lt;header&gt;</span>, <span class="keyword">&lt;nav&gt;</span>, and <span class="keyword">&lt;article&gt;</span> describe the meaning of content, not just its appearance.</p>
+        
+        <p>Always test your websites on <span class="highlight">multiple devices</span> and browsers to ensure <span class="important">cross-compatibility</span>.</p>
+    </div>
+    
+    <!-- Third div section -->
+    <div class="content-section">
+        <h2>CSS Best Practices</h2>
+        <p>For maintainable stylesheets, use <span class="keyword">class selectors</span> rather than relying too heavily on element selectors. This makes your CSS more <span class="highlight">reusable</span> and <span class="highlight">modular</span>.</p>
+        
+        <p>Consider using <span class="important">CSS variables</span> for values you use repeatedly, like colors and spacing. This makes global changes much easier.</p>
+    </div>
+</body>
+</html>

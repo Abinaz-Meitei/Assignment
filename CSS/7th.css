@@ -1,0 +1,109 @@
+/* Base Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Sticky Header */
+.sticky-header {
+    position: sticky;
+    top: 0;
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    z-index: 100;
+    border-bottom: 3px solid #388E3C;
+}
+
+/* Fixed Element */
+.fixed-box {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #F44336;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    z-index: 90;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Demo Sections */
+.demo-section {
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 800px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Box Styles */
+.box {
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 5px;
+    width: 60%;
+}
+
+.static-box {
+    position: static;
+    background-color: #BBDEFB;
+    border: 2px solid #2196F3;
+}
+
+.reference-box {
+    background-color: #FFCDD2;
+    border: 2px dashed #F44336;
+    opacity: 0.7;
+}
+
+.relative-box {
+    position: relative;
+    background-color: #C8E6C9;
+    border: 2px solid #4CAF50;
+    left: 30px;
+    top: 20px;
+}
+
+/* Absolute Positioning Container */
+.relative-container {
+    position: relative;
+    min-height: 200px;
+}
+
+.absolute-box {
+    position: absolute;
+    background-color: #FFE0B2;
+    border: 2px solid #FF9800;
+    bottom: 40px;
+    right: 50px;
+    width: 50%;
+}
+
+/* Scroll Content */
+.scroll-content {
+    margin: 50px auto;
+    padding: 20px;
+    max-width: 800px;
+}
+
+.sticky-note {
+    position: sticky;
+    top: 100px;
+    background-color: #D1C4E9;
+    border: 2px solid #7E57C2;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.content-block {
+    height: 1000px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+}

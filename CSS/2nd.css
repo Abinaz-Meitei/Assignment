@@ -1,0 +1,96 @@
+/* Named color */
+.named {
+    color: red;
+    font-size: 24px;
+    text-align: center;
+}
+
+/* HEX code */
+.hex {
+    background-color: #096ffc;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* RGB */
+.rgb-box {
+    color: rgb(123, 45, 67);
+    background-color: #f0f0f0;
+    padding: 15px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+/* RGBA */
+.rgba {
+    background-color: rgba(0, 255, 0, 0.3);
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+/* HSL */
+.hsl {
+    color: hsl(120, 100%, 50%);
+    text-align: center;
+    font-size: 24px;
+    text-shadow: 1px 1px 2px #000;
+}
+
+/* Border example with different color formats */
+.border-example {
+    border: 5px solid;
+    border-color: orange; /* named color */
+    border-top-color: #ff00ff; /* HEX */
+    border-right-color: rgb(0, 0, 255); /* RGB */
+    border-bottom-color: rgba(255, 0, 0, 0.5); /* RGBA */
+    border-left-color: hsl(240, 100%, 50%); /* HSL */
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Color palette styles */
+.color-palette {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+}
+
+.color-palette h2 {
+    text-align: center;
+    color: #333;
+}
+
+.color-box {
+    padding: 15px;
+    margin: 10px 0;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.named-color {
+    background-color: red;
+}
+
+.hex-color {
+    background-color: #096ffc;
+}
+
+.rgb-color {
+    background-color: rgb(123, 45, 67);
+}
+
+.rgba-color {
+    background-color: rgba(0, 255, 0, 0.3);
+    color: black;
+}
+
+.hsl-color {
+    background-color: hsl(120, 100%, 50%);
+}

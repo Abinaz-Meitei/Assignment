@@ -1,0 +1,15 @@
+/* External CSS */
+.external-style {
+    font-family: 'Verdana', sans-serif;
+    background-color: #e6e6fa;
+    color: #4b0082;
+    padding: 15px;
+    margin-top: 20px;
+    border: 1px solid #9370db;
+    border-radius: 8px;
+}
+
+.external-style h2 {
+    color: #800080;
+    text-decoration: underline;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Dimensions Demo</title>
+    <link rel="stylesheet" href="6th.css">
+</head>
+<body>
+    <h1>CSS Dimension Units Demonstration</h1>
+    
+    <div class="container">
+        <!-- Fixed Pixel Dimensions -->
+        <section class="dimension-section">
+            <h2>1. Fixed Pixel Dimensions</h2>
+            <div class="box pixel-box">
+                300px × 200px
+            </div>
+        </section>
+
+        <!-- Percentage Dimensions -->
+        <section class="dimension-section">
+            <h2>2. Percentage Dimensions</h2>
+            <div class="box percent-box">
+                80% width × 25% height
+            </div>
+        </section>
+
+        <!-- Viewport Dimensions -->
+        <section class="dimension-section">
+            <h2>3. Viewport Units (vw/vh)</h2>
+            <div class="box viewport-box">
+                50vw × 20vh
+            </div>
+        </section>
+
+        <!-- Constrained Dimensions -->
+        <section class="dimension-section">
+            <h2>4. Constrained Dimensions</h2>
+            <div class="box constrained-box">
+                min-height: 150px<br>
+                max-width: 600px
+            </div>
+        </section>
+
+        <!-- Mixed Units -->
+        <section class="dimension-section">
+            <h2>5. Mixed Units</h2>
+            <div class="box mixed-box">
+                70% width × 150px height
+            </div>
+        </section>
+    </div>
+
+    <div class="resize-instructions">
+        <p>Resize your browser window to observe responsive behavior</p>
+    </div>
+</body>
+</html>

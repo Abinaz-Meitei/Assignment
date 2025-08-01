@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Types Demonstration</title>
+    
+    <!-- Internal CSS -->
+    <style>
+        p {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f8ff;
+            color: #006400;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+    
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="1st.css">
+</head>
+<body>
+    <!-- Inline CSS -->
+    <h1 style="font-family: 'Georgia', serif; background-color: #ffe4e1; color: #8b0000; padding: 10px; text-align: center;">
+        This heading is styled with inline CSS
+    </h1>
+    
+    <!-- Internal CSS styled paragraph -->
+    <p>
+        This paragraph is styled using internal CSS. The internal CSS is defined in the &lt;style&gt; tag within the &lt;head&gt; section of this document.
+    </p>
+    
+    <!-- External CSS styled section -->
+    <section class="external-style">
+        <h2>This section is styled with external CSS</h2>
+        <p>The styles for this section come from the external style.css file located in the css folder.</p>
+    </section>
+</body>
+</html>

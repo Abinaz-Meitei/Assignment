@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Overflow Property Demonstration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .overflow-box {
+            width: 300px;
+            height: 150px;
+            padding: 15px;
+            border: 2px solid #333;
+            border-radius: 5px;
+            margin-bottom: 30px;
+            background-color: #f0f0f0;
+        }
+        
+        .visible {
+            overflow: visible;
+            background-color: #ffcccc;
+        }
+        
+        .hidden {
+            overflow: hidden;
+            background-color: #ccffcc;
+        }
+        
+        .scroll {
+            overflow: scroll;
+            background-color: #ccccff;
+        }
+        
+        .auto {
+            overflow: auto;
+            background-color: #ffffcc;
+        }
+        
+        .property-name {
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #333;
+        }
+        
+        .description {
+            background-color: #e0e0e0;
+            padding: 15px;
+            border-left: 4px solid #666;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Overflow Property Demonstration</h1>
+        
+        <div class="description">
+            <p>This page demonstrates different overflow property values in CSS. Each box below has the same fixed dimensions (300px × 150px) and contains the same long paragraph of text, but with different overflow properties applied.</p>
+        </div>
+        
+        <!-- Overflow: visible -->
+        <div class="property-name">overflow: visible (default)</div>
+        <div class="overflow-box visible">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris. Vivamus hendrerit arcu sed erat molestie vehicula. Sed auctor neque eu tellus rhoncus ut eleifend nibh porttitor. Ut in nulla enim. Phasellus molestie magna non est bibendum non venenatis nisl tempor. Suspendisse dictum feugiat nisl ut dapibus. Mauris iaculis porttitor posuere. Praesent id metus massa, ut blandit odio. Proin quis tortor orci. Etiam at risus et justo dignissim congue. Donec congue lacinia dui, a porttitor lectus condimentum laoreet.</p>
+        </div>
+        
+        <!-- Overflow: hidden -->
+        <div class="property-name">overflow: hidden</div>
+        <div class="overflow-box hidden">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris. Vivamus hendrerit arcu sed erat molestie vehicula. Sed auctor neque eu tellus rhoncus ut eleifend nibh porttitor. Ut in nulla enim. Phasellus molestie magna non est bibendum non venenatis nisl tempor. Suspendisse dictum feugiat nisl ut dapibus. Mauris iaculis porttitor posuere. Praesent id metus massa, ut blandit odio. Proin quis tortor orci. Etiam at risus et justo dignissim congue. Donec congue lacinia dui, a porttitor lectus condimentum laoreet.</p>
+        </div>
+        
+        <!-- Overflow: scroll -->
+        <div class="property-name">overflow: scroll</div>
+        <div class="overflow-box scroll">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris. Vivamus hendrerit arcu sed erat molestie vehicula. Sed auctor neque eu tellus rhoncus ut eleifend nibh porttitor. Ut in nulla enim. Phasellus molestie magna non est bibendum non venenatis nisl tempor. Suspendisse dictum feugiat nisl ut dapibus. Mauris iaculis porttitor posuere. Praesent id metus massa, ut blandit odio. Proin quis tortor orci. Etiam at risus et justo dignissim congue. Donec congue lacinia dui, a porttitor lectus condimentum laoreet.</p>
+        </div>
+        
+        <!-- Overflow: auto -->
+        <div class="property-name">overflow: auto</div>
+        <div class="overflow-box auto">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris. Vivamus hendrerit arcu sed erat molestie vehicula. Sed auctor neque eu tellus rhoncus ut eleifend nibh porttitor. Ut in nulla enim. Phasellus molestie magna non est bibendum non venenatis nisl tempor. Suspendisse dictum feugiat nisl ut dapibus. Mauris iaculis porttitor posuere. Praesent id metus massa, ut blandit odio. Proin quis tortor orci. Etiam at risus et justo dignissim congue. Donec congue lacinia dui, a porttitor lectus condimentum laoreet.</p>
+        </div>
+        
+        <div class="description">
+            <h3>Observations:</h3>
+            <ul>
+                <li><strong>visible (default)</strong>: Content overflows outside the box boundaries</li>
+                <li><strong>hidden</strong>: Content is clipped and hidden when it overflows</li>
+                <li><strong>scroll</strong>: Scrollbars are always visible, allowing scrolling to see overflowed content</li>
+                <li><strong>auto</strong>: Scrollbars appear only when needed (when content overflows)</li>
+                <li>The overflow property is particularly useful when working with fixed dimensions</li>
+                <li>Overflow can be specified separately for x and y axes (overflow-x and overflow-y)</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
